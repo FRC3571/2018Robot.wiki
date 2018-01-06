@@ -42,7 +42,7 @@
 8. Click **Add** → **Standard VM** → **Next**
 9. Click **Directory...** and find the directory of the JDK you just installed.
     * By Default the JDK is located in **C:\Program Files\Java** 
-    * The directory name looks like this **jdk1.8.0_111** 
+    * The directory name looks like this **jdk1.8.0_152** 
     * **Warning** select your **JDK** folder not the JRE
 10. Then **select** the **jdk** you just added and click OK.
 11. Finally to generate the FRC Java library, create a **new frc project**
