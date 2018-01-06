@@ -3,7 +3,8 @@
 ### Java Requirements:
 * Eclipse 4.4 or later (Codename Oxygen, Luna, Mars, or Neon)
 * Eclipse IDE for Java Developers
-* Java Development Tools
+* Java 8 Development Tools
+    * **WARNING** Java 9 will not be supported during the 2018 season as it has some breaking changes
 * Robot Java Development
 
 [**Click here to Setup Java on your machine**](Java-IDE-First-Steps)
